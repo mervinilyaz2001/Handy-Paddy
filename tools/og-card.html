@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><link rel="stylesheet" href="../css/styles.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #10263A; }
+  body { padding: 0 !important; }
+  .card { position: relative; width: 1200px; height: 630px; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 40px; padding: 0 70px 60px; box-sizing: border-box; color: #fff; }
+  .card h1 { font-family: var(--display); font-stretch: 120%; font-weight: 880; font-size: 82px; line-height: .96; letter-spacing: -.02em; }
+  .card h1 span { color: #FF6B1A; }
+  .card .logo { margin-bottom: 30px; }
+  .card .logo-word { color: #fff; font-size: 30px; }
+  .card .logo-word small { color: #A8BBC6; font-size: 15px; }
+  .card .logo-mark { width: 56px; height: 56px; }
+  .card .tag { margin-top: 26px; font-size: 26px; color: #A8BBC6; }
+  .card .board { transform: rotate(2deg); }
+  .card .hero-list li { font-size: 25px; }
+  .card .hero-list .hl-text::after { transform: none !important; animation: none !important; }
+  .card .hero-list li::after { opacity: 1 !important; animation: none !important; transform: none !important; }
+  .card .stamp { opacity: .88 !important; animation: none !important; transform: rotate(-11deg) !important; }
+  .tapebar { position: absolute; left: 0; right: 0; bottom: 0; height: 46px; background: #FF6B1A; border-top: 2px solid #10263A; }
+  .tapebar .tape-ticks { top: 0; }
+</style></head>
+<body><div class="card">
+  <div>
+    <div class="logo"><span class="logo-mark"><svg viewBox="0 0 40 40"><rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#FF6B1A" stroke="#fff" stroke-width="3"/><path d="M10.5 21.5 17 28 30 12.5" fill="none" stroke="#10263A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="logo-word">Handy Paddy<small>Renovations · Arklow</small></span></div>
+    <h1>Every house has a list. <span>Hand it to Paddy.</span></h1>
+    <p class="tag">Fix-ups &amp; room makeovers · 085 201 0486</p>
+  </div>
+  <div class="board"><div class="board-clip"><span></span></div><div class="board-paper" style="padding-bottom:calc(var(--rule)*1.6)">
+    <p class="paper-head"><span>Jobs for Paddy</span><span class="paper-date">Sat</span></p>
+    <ol class="hero-list"><li><span class="hl-text">Drip in the bathroom tap</span></li><li><span class="hl-text">Back door sticking</span></li><li><span class="hl-text">TV + shelves</span></li><li><span class="hl-text">Paint the hall</span></li><li><span class="hl-text">Do up the box room</span></li></ol>
+    <p class="stamp"><span>Sorted</span><small>Handy Paddy</small></p>
+  </div></div>
+  <div class="tapebar"><div class="tape-ticks"></div></div>
+</div></body></html>
