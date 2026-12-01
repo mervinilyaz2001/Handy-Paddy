@@ -1,34 +1,53 @@
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><link rel="stylesheet" href="../css/styles.css">
 <style>
-  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #10263A; }
-  body { padding: 0 !important; }
-  .card { position: relative; width: 1200px; height: 630px; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 40px; padding: 0 70px 60px; box-sizing: border-box; color: #fff; }
-  .card h1 { font-family: var(--display); font-stretch: 120%; font-weight: 880; font-size: 82px; line-height: .96; letter-spacing: -.02em; }
-  .card h1 span { color: #FF6B1A; }
-  .card .logo { margin-bottom: 30px; }
-  .card .logo-word { color: #fff; font-size: 30px; }
-  .card .logo-word small { color: #A8BBC6; font-size: 15px; }
-  .card .logo-mark { width: 56px; height: 56px; }
-  .card .tag { margin-top: 26px; font-size: 26px; color: #A8BBC6; }
-  .card .board { transform: rotate(2deg); }
-  .card .hero-list li { font-size: 25px; }
-  .card .hero-list .hl-text::after { transform: none !important; animation: none !important; }
-  .card .hero-list li::after { opacity: 1 !important; animation: none !important; transform: none !important; }
-  .card .stamp { opacity: .88 !important; animation: none !important; transform: rotate(-11deg) !important; }
-  .tapebar { position: absolute; left: 0; right: 0; bottom: 0; height: 46px; background: #FF6B1A; border-top: 2px solid #10263A; }
-  .tapebar .tape-ticks { top: 0; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; padding: 0 !important; }
+  .hero { height: 630px; }
+  .og { position: relative; padding: 34px 60px 0; }
+  .og .poster-head { font-size: 17px; }
+  .og .poster-svg { width: 860px; margin: 18px auto 0; }
+  .og .line { margin-top: 20px; border-top: 3px solid #10263A; padding-top: 18px; display: flex; justify-content: space-between; align-items: baseline; }
+  .og .line b { font-family: var(--display); font-stretch: 108%; font-weight: 850; font-size: 37px; letter-spacing: -.01em; }
+  .og .line span { font-family: var(--display); font-weight: 800; font-size: 30px; }
 </style></head>
-<body><div class="card">
-  <div>
-    <div class="logo"><span class="logo-mark"><svg viewBox="0 0 40 40"><rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#FF6B1A" stroke="#fff" stroke-width="3"/><path d="M10.5 21.5 17 28 30 12.5" fill="none" stroke="#10263A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="logo-word">Handy Paddy<small>Renovations · Arklow</small></span></div>
-    <h1>Every house has a list. <span>Hand it to Paddy.</span></h1>
-    <p class="tag">Fix-ups &amp; room makeovers · 085 201 0486</p>
-  </div>
-  <div class="board"><div class="board-clip"><span></span></div><div class="board-paper" style="padding-bottom:calc(var(--rule)*1.6)">
-    <p class="paper-head"><span>Jobs for Paddy</span><span class="paper-date">Sat</span></p>
-    <ol class="hero-list"><li><span class="hl-text">Drip in the bathroom tap</span></li><li><span class="hl-text">Back door sticking</span></li><li><span class="hl-text">TV + shelves</span></li><li><span class="hl-text">Paint the hall</span></li><li><span class="hl-text">Do up the box room</span></li></ol>
-    <p class="stamp"><span>Sorted</span><small>Handy Paddy</small></p>
-  </div></div>
-  <div class="tapebar"><div class="tape-ticks"></div></div>
-</div></body></html>
+<body><section class="hero"><div class="og">
+  <div class="poster-head"><p>Handyman &amp; renovations · Ferrybank, Arklow</p><p>★★★★★ 5.0 on Google</p></div>
+  <svg class="poster-svg" viewBox="0 0 1200 500" focusable="false" aria-hidden="true">
+        <defs>
+          <pattern id="tapeTicks" x="-1130" y="-24" width="50" height="48" patternUnits="userSpaceOnUse">
+            <path d="M1 0v21M26 0v13M6 0v7M11 0v7M16 0v7M21 0v7M31 0v7M36 0v7M41 0v7M46 0v7" fill="none" stroke="#10263A" stroke-width="2.2"/>
+          </pattern>
+        </defs>
+
+        <g class="pl" fill="#10263A">
+          <text x="-16.3" y="215">H</text><text x="237.4" y="215">A</text><text x="479.2" y="215">N</text><text x="716.6" y="215">D</text><text x="954" y="215">Y</text>
+          <text x="-16.3" y="432">P</text><text x="225.6" y="432">A</text><text x="475.3" y="432">D</text><text x="708.6" y="432">D</text><text x="954" y="432">Y</text>
+        </g>
+
+        <g transform="translate(1110 440) rotate(16.03)">
+          <g class="tape-blade" >
+            <rect x="-1132" y="-18" width="1142" height="48" fill="#10263A" opacity=".22"/>
+            <rect x="-1132" y="-24" width="1142" height="48" fill="#FFD43B" stroke="#10263A" stroke-width="3"/>
+            <rect x="-1132" y="-24" width="1142" height="48" fill="url(#tapeTicks)"/>
+            <g class="tape-nums" fill="#10263A" text-anchor="middle">
+              <text x="-1030" y="18">10</text><text x="-930" y="18">20</text><text x="-830" y="18">30</text><text x="-730" y="18">40</text><text x="-630" y="18">50</text><text x="-530" y="18">60</text><text x="-430" y="18">70</text><text x="-330" y="18">80</text><text x="-230" y="18">90</text><text x="-130" y="18" fill="#D2360F">100</text>
+            </g>
+            <rect x="-1142" y="-31" width="13" height="62" rx="2" fill="#C7CED4" stroke="#10263A" stroke-width="3"/>
+            <circle cx="-1121" cy="-12" r="3" fill="#7F8A93"/><circle cx="-1121" cy="12" r="3" fill="#7F8A93"/>
+          </g>
+          <!-- case -->
+          <rect x="-6" y="-122" width="162" height="158" rx="36" fill="#10263A" opacity=".25"/>
+          <rect x="-12" y="-130" width="162" height="158" rx="36" fill="#FFF4E2" stroke="#10263A" stroke-width="6"/>
+          <path d="M-12 -10h162v2a36 36 0 0 1-36 36h-90a36 36 0 0 1-36-36Z" fill="#10263A"/>
+          <rect x="104" y="-146" width="30" height="20" rx="6" fill="#FF6B1A" stroke="#10263A" stroke-width="5"/>
+          <circle cx="70" cy="-66" r="44" fill="#10263A"/>
+          <path d="M50 -66l13 13 26-30" fill="none" stroke="#FF6B1A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="-18" y="-30" width="14" height="60" rx="3" fill="#10263A"/>
+        </g>
+
+        <!-- letters the tape passes behind, drawn again on top -->
+        <g class="pl" fill="#10263A"><text x="237.4" y="215">A</text><text x="708.6" y="432">D</text></g>
+      </svg>
+  <div class="line"><b>Arklow's handyman for the jobs you keep putting off.</b></div>
+  <div class="line" style="border:0;padding-top:4px;margin-top:6px"><span>085 201 0486</span></div>
+</div></section></body></html>

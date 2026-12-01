@@ -78,11 +78,11 @@ The themes: repeat customers, high standards, attention to detail, tidy, friendl
 
 ## 7. The concept and why each part is there
 
-**Big idea: "Every house has a list. Hand it to Paddy."** It plays on the name, and it matches how people think about handyman work: a list on the fridge. The whole site is built around that list.
+**Headline: "Arklow's handyman for the jobs you keep putting off."** It says who, where and what in one line, and names the feeling that makes people finally ring. The list of jobs runs through the rest of the site: build it, send it, get one straight price.
 
 | Section | Why |
 |---|---|
-| Hero clipboard, jobs ticked off one by one, stamped "Sorted" | Shows the outcome in two seconds, in Irish household terms (front room, box room) |
+| Poster hero: giant HANDY PADDY with a tape measure woven through the letters | Brand recall first. Poster technique: oversized type, the subject layered in front of and behind the letters, the case breaking the edge of the frame |
 | Tape-measure strip | Trust points in the trade's own visual language |
 | "Too small for a builder. Too fiddly for a Saturday." | Names the real frustration and the gap competitors leave |
 | Tap-the-house list builder | 14 common jobs on a cutaway house. Each tap adds to the list, and the list goes with the enquiry. One enquiry with several jobs is a more valuable visit than one with a single job. |

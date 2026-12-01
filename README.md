@@ -2,7 +2,7 @@
 
 Concept website for Handy Paddy Renovations, a handyman and renovation business in Ferrybank, Arklow, Co. Wicklow.
 
-**Idea:** every house has a list of jobs. Visitors build theirs by tapping a cutaway house, and send the whole list to Paddy in one go.
+**Idea:** Arklow's handyman for the jobs you keep putting off. Visitors build a list of jobs by tapping a cutaway house, and send the whole list to Paddy for one straight price.
 
 The research behind it (every profile found, the reviews, competitors, keyword targets and recommendations) is in [`docs/research.md`](docs/research.md).
 
@@ -23,7 +23,7 @@ No build step and no dependencies. Open `index.html` through any web server, or 
 
 ## Sections
 
-1. Hero with a clipboard of jobs that tick off and get stamped "Sorted"
+1. Poster hero: giant HANDY PADDY with a tape measure woven through the letters (it pulls out of its case on load), a review sticker, and the headline "Arklow's handyman for the jobs you keep putting off."
 2. Tape-measure trust strip
 3. The problem: too small for a builder, too fiddly for a Saturday
 4. **Build your list**: 14 jobs on a cutaway house, plus your own jobs, saved in the browser

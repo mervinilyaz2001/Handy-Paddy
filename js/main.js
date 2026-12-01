@@ -318,7 +318,7 @@
 
   /* ------------------------------------------------------------------ makeover cutaway */
   var STEPS = {
-    0: ["The whole job", "Six layers, in order, each one done before the next goes on. Skip one and the next layer shows it. Tap a step to see what it's for."],
+    0: ["The whole job", "Each layer only goes on once the one underneath is right. Cut a corner on one and it shows in the finish. Tap a step to see what it's for."],
     1: ["Step 1 · Strip back", "Old, cracked or damp plasterboard comes off, back to the blockwork. Now you can see what's going on behind the wall before anything new goes up."],
     2: ["Step 2 · Insulate", "With the wall open, insulation goes in before it's closed up again. It's the easiest it will ever be to do, and you'll feel it when the heating's on."],
     3: ["Step 3 · Board", "New plasterboard, fixed straight and flat, with the joints taped so they don't show through later."],
@@ -493,6 +493,19 @@
       f.addEventListener("input", function () { var w = f.closest(".field, .consent"); if (w && w.classList.contains("invalid")) { w.classList.remove("invalid"); f.removeAttribute("aria-invalid"); } });
     });
   }
+
+  /* ------------------------------------------------------------------ hero: the tape measure pulls out of its case */
+  (function tapeIntro() {
+    var blade = $("#tapeBlade");
+    if (!blade || !doc.documentElement.classList.contains("motion") || typeof blade.getBBox !== "function") return;
+    var anim = svgEl("animateTransform", { attributeName: "transform", type: "scale", from: "0.04 1", to: "1 1", dur: "1.15s", begin: "indefinite", fill: "freeze", calcMode: "spline", keyTimes: "0;1", keySplines: "0.16 0.84 0.24 1" });
+    if (typeof anim.beginElement !== "function") return;
+    blade.setAttribute("transform", "scale(0.04 1)");
+    blade.appendChild(anim);
+    setTimeout(function () {
+      try { anim.beginElement(); } catch (e) { blade.removeAttribute("transform"); }
+    }, 350);
+  })();
 
   /* ------------------------------------------------------------------ action bar: tuck away over the form */
   var bar = $("#actionBar"), quote = $("#quote");
